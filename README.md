@@ -1,16 +1,20 @@
 ## Hi there 👋
 
-<!--
-**smbakob/smbakob** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
 - 🔭 I’m currently working on ...
+starting an ecommerce business 
+getting my first certificication 
 - 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
+python more in depth 
+networking 
+full breakdown of machine learning
+how to use ai to my advantage
 - 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
+anything anyone is willing to teach me
+how to navigate college 
+finding internships and new job opportunities
 - 📫 How to reach me: ...
-- 😄 Pronouns: ...
+phone: 3038681257
+gmail: smbakob1254@gmail.com
 - ⚡ Fun fact: ...
--->
+I love to learn anything new 
+i sing dance model and love to work with horses
